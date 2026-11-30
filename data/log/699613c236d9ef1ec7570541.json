@@ -1,56 +1,5 @@
 [
   {
-    "timestamp": "2026-10-16T08:49:11.495649+00:00",
-    "changes": [
-      "Casilla 'Pruebas' cambió de estado: en_curso -> completado",
-      "Avance de requisitos para inicio de PES: 93% → 94%."
-    ],
-    "alerts": [
-      {
-        "casilla": "Pruebas",
-        "evento": "Cambió de estado (en_curso → completado)",
-        "quien": "Sin acción pendiente (completada)",
-        "fecha_limite": "-"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-16T13:02:49.036236+00:00",
-    "changes": [
-      "Avance general del proyecto: 77% → 78%.",
-      "Avance de requisitos para inicio de PES: 94% → 95%."
-    ],
-    "alerts": []
-  },
-  {
-    "timestamp": "2026-10-26T14:53:14.262284+00:00",
-    "changes": [
-      "'PO N': avanzó de etapa — ahora Esperando respuesta/revisión del Coordinador (CEN) (fecha límite 09-11-2026)."
-    ],
-    "alerts": [
-      {
-        "casilla": "PO N",
-        "evento": "Avanzó de etapa",
-        "quien": "Esperando respuesta/revisión del Coordinador (CEN)",
-        "fecha_limite": "09-11-2026"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-26T20:48:25.262039+00:00",
-    "changes": [
-      "'Prot P': avanzó de etapa — ahora Esperando respuesta/revisión del Coordinador (CEN) (fecha límite 09-11-2026)."
-    ],
-    "alerts": [
-      {
-        "casilla": "Prot P",
-        "evento": "Avanzó de etapa",
-        "quien": "Esperando respuesta/revisión del Coordinador (CEN)",
-        "fecha_limite": "09-11-2026"
-      }
-    ]
-  },
-  {
     "timestamp": "2026-11-04T19:27:36.952972+00:00",
     "changes": [
       "Casilla 'Cronograma' cambió de estado: completado -> en_curso",
@@ -165,6 +114,29 @@
         "evento": "Avanzó de etapa",
         "quien": "Esperando que Grenergy cargue un documento",
         "fecha_limite": "20-11-2026"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-11-30T20:51:41.807895+00:00",
+    "changes": [
+      "Casilla 'Carta SEC' cambió de estado: completado -> en_curso",
+      "'Carta SEC': nuevo pendiente — Esperando que Grenergy cargue un documento (fecha límite 01-12-2026).",
+      "Avance general del proyecto: 81% → 80%.",
+      "Avance de requisitos para inicio de PES: 98% → 97%."
+    ],
+    "alerts": [
+      {
+        "casilla": "Carta SEC",
+        "evento": "Cambió de estado (completado → en_curso)",
+        "quien": "Esperando que Grenergy cargue un documento",
+        "fecha_limite": "01-12-2026"
+      },
+      {
+        "casilla": "Carta SEC",
+        "evento": "Nuevo pendiente",
+        "quien": "Esperando que Grenergy cargue un documento",
+        "fecha_limite": "01-12-2026"
       }
     ]
   }
