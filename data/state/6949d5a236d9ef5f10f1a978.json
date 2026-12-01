@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-01T12:31:45.760065+00:00",
+  "fetched_at": "2026-12-01T22:18:30.655490+00:00",
   "name": "PFV BESS Planchón",
   "correlativo": 5442,
-  "completition_status": 79,
-  "completition_pes": 97,
+  "completition_status": 80,
+  "completition_pes": 98,
   "service_estimate_date": "2026-12-15T00:00:00",
   "operative_estimate_date": "2027-03-03T00:00:00",
   "reception_date": "2025-12-18T00:00:00",
@@ -195,7 +195,7 @@
     },
     "req604792ec36d9ef3b4fd75707": {
       "text": "PLATAFORMAS PES",
-      "state": "en_curso",
+      "state": "completado",
       "is_container": true
     },
     "req6047918036d9ef2de309723d": {
@@ -205,7 +205,7 @@
     },
     "req604791af36d9ef530b47bbd7": {
       "text": "Pronósticos",
-      "state": "en_curso",
+      "state": "completado",
       "is_container": false
     },
     "req60612e2236d9ef1fc3814a92": {
@@ -322,13 +322,6 @@
         "Listado de Requerimientos\n50%\nPLAN DE ENERGIZACIÓN GENERACIÓN\nEncargado: Departamento Conexiones\nI.2\nRecepción plan de energización Generación\nI.2\nRevisión Plan de Energización Generación\n¿Qué estoy viendo?\n\nDescripción\n\nLa Empresa solicitante debe hacer envío del plan de Energización de acuerdo al AT.\n\nEstado: Esta tarea está pendiente.\n\nArchivo(s):\n\n\n\nResponsable\n\nGRS\n\nPlazo\n\n1 días hábiles\n\nFecha límite\n\n25-11-2026\n\nHistorial de movimientos"
       ]
     },
-    "req604791af36d9ef530b47bbd7": {
-      "casilla": "Pronósticos",
-      "parent_group": "PLATAFORMAS PES",
-      "sub_panels": [
-        "Listado de Requerimientos\n0%\n'PRONÓSTICOS\nEncargado: Departamento Conexiones\nI.1\nConfirmación de Pronósticos\n¿Qué estoy viendo?\n\nDescripción\n\nConfirmación del correcto envío de Pronósticos a través de la Plataforma Opreal\n\nEstado: Esta tarea está pendiente.\n\nResponsable\n\nPlazo\n\n5 días hábiles\n\nFecha límite\n\n16-11-2026\n\nHistorial de movimientos"
-      ]
-    },
     "req5d4c9a3d36d9ef7615c07cfb": {
       "casilla": "IT PES",
       "parent_group": "OTROS EO",
@@ -360,11 +353,19 @@
   },
   "first_seen": {
     "req665604b236d9ef441648202b|La Empresa solicitante debe hacer envío del plan de Energización de acuerdo al AT.": "2026-11-24T19:21:38.886778+00:00",
-    "req604791af36d9ef530b47bbd7|Confirmación del correcto envío de Pronósticos a través de la Plataforma Opreal": "2026-11-09T21:58:39.271083+00:00",
     "req5d4c9a3d36d9ef7615c07cfb|Para solicitar revisión de Información Tecnica se debe cumplir con los porcentajes de Completitud minimos solicitados en el ANIT. Una vez revisada la información se procedera de acuerdo a lo informado en los documentos de revisión de la Información Técnica. Para solicitar una nueva revisión, se debe incluir una Minuta de Respuestas a las Observaciones emitidas por el Coordinador.": "2026-10-15T02:01:00.810069+00:00",
     "req5d4da16b36d9ef76172b5bc4|Solicitud de revisión de Print Out de Relés existentes modificados.": "2026-11-26T20:58:40.019833+00:00",
     "req64e3afeb36d9ef23190ab0a4|Solicitud de Revisión de Pruebas End to End": "2026-11-26T20:58:40.019843+00:00",
     "req5d4da9c336d9ef761837419c|La Empresa Solicitante debe enviar antecedentes para la declaración de Costos Variables Combustibles y No Combustibles": "2026-11-26T20:58:40.019852+00:00"
   },
-  "avance_prev": {}
+  "avance_prev": {
+    "completition_status": {
+      "antes": 79,
+      "changed_at": "2026-12-01T22:18:30.655754+00:00"
+    },
+    "completition_pes": {
+      "antes": 97,
+      "changed_at": "2026-12-01T22:18:30.655758+00:00"
+    }
+  }
 }
