@@ -292,5 +292,26 @@
         "fecha_limite": "-"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-03T03:30:44.729701+00:00",
+    "changes": [
+      "Casilla 'REUC' cambió de estado: pendiente -> en_curso",
+      "'REUC': nuevo pendiente — Esperando respuesta/revisión del Coordinador (CEN) (fecha límite 10-12-2026)."
+    ],
+    "alerts": [
+      {
+        "casilla": "REUC",
+        "evento": "Cambió de estado (pendiente → en_curso)",
+        "quien": "Esperando respuesta/revisión del Coordinador (CEN)",
+        "fecha_limite": "10-12-2026"
+      },
+      {
+        "casilla": "REUC",
+        "evento": "Nuevo pendiente",
+        "quien": "Esperando respuesta/revisión del Coordinador (CEN)",
+        "fecha_limite": "10-12-2026"
+      }
+    ]
   }
 ]

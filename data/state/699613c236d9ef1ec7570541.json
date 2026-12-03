@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-02T18:44:24.504514+00:00",
+  "fetched_at": "2026-12-03T03:30:51.355356+00:00",
   "name": "NI BESS Tamango ",
   "correlativo": 6092,
   "completition_status": 81,
-  "completition_pes": 98,
+  "completition_pes": 99,
   "service_estimate_date": "2026-12-04T00:00:00",
   "operative_estimate_date": "2027-03-15T00:00:00",
   "reception_date": "2026-02-16T00:00:00",
@@ -180,7 +180,7 @@
     },
     "req5d4d9fe036d9ef7615c4a7d9": {
       "text": "Carta SEC",
-      "state": "en_curso",
+      "state": "completado",
       "is_container": false
     },
     "req604792ec36d9ef3b4fd75707": {
@@ -284,20 +284,17 @@
       "casilla": "Plan Ener Gx",
       "parent_group": "OTROS PES",
       "sub_panels": [
-        "Listado de Requerimientos\n50%\nPLAN DE ENERGIZACIÓN GENERACIÓN\nEncargado: Departamento Conexiones\nI.2\nRecepción plan de energización Generación\nI.2\nRevisión Plan de Energización Generación\n¿Qué estoy viendo?\n\nDescripción\n\nLa Empresa solicitante debe hacer envío del plan de Energización de acuerdo al AT.\n\nEstado: Esta tarea está pendiente.\n\nArchivo(s):\n\n\n\nResponsable\n\nGLS\n\nPlazo\n\n1 días hábiles\n\nFecha límite\n\n20-11-2026\n\nHistorial de movimientos"
-      ]
-    },
-    "req5d4d9fe036d9ef7615c4a7d9": {
-      "casilla": "Carta SEC",
-      "parent_group": "OTROS PES",
-      "sub_panels": [
-        "Listado de Requerimientos\n50%\n'COMUNICACIÓN A LA SEC\nEncargado: Departamento Conexiones\nI.2\nCarta a la SEC\n¿Qué estoy viendo?\n\nDescripción\n\nComunicación a la SEC con 15 días de anticipación a la energización de instalaciones, según se indica en el Artículo 72°17 de la LGSE\n\nEstado: Esta tarea está pendiente.\n\nArchivo(s):\n\n\n\nResponsable\n\nGLS\n\nPlazo\n\n1 días hábiles\n\nFecha límite\n\n01-12-2026\n\nHistorial de movimientos"
+        "Listado de Requerimientos\n75%\nPLAN DE ENERGIZACIÓN GENERACIÓN\nEncargado: Departamento Conexiones\nI.2\nRecepción plan de energización Generación\nI.2\nRevisión Plan de Energización Generación\n¿Qué estoy viendo?\n\nDescripción\n\nEl coordinador emitirá su aprobación u observaciones al documento\n\nEstado: Esta tarea está pendiente.\n\nArchivo(s):\n\n\n\nResponsable\n\nPlazo\n\n10 días hábiles\n\nFecha límite\n\n17-12-2026\n\nDepende de\n\nRecepción plan de energización Generación\nHistorial de movimientos"
       ]
     }
   },
   "first_seen": {
-    "req665604b236d9ef441648202b|La Empresa solicitante debe hacer envío del plan de Energización de acuerdo al AT.": "2026-11-19T19:59:56.870398+00:00",
-    "req5d4d9fe036d9ef7615c4a7d9|Comunicación a la SEC con 15 días de anticipación a la energización de instalaciones, según se indica en el Artículo 72°17 de la LGSE": "2026-11-30T20:51:41.806556+00:00"
+    "req665604b236d9ef441648202b|El coordinador emitirá su aprobación u observaciones al documento": "2026-12-03T03:30:51.355505+00:00"
   },
-  "avance_prev": {}
+  "avance_prev": {
+    "completition_pes": {
+      "antes": 98,
+      "changed_at": "2026-12-03T03:30:51.355527+00:00"
+    }
+  }
 }

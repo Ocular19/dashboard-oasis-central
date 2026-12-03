@@ -157,5 +157,27 @@
         "fecha_limite": "-"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-03T03:30:51.356844+00:00",
+    "changes": [
+      "Casilla 'Carta SEC' cambió de estado: en_curso -> completado",
+      "'Plan Ener Gx': avanzó de etapa — ahora Esperando respuesta/revisión del Coordinador (CEN) (fecha límite 17-12-2026).",
+      "Avance de requisitos para inicio de PES: 98% → 99%."
+    ],
+    "alerts": [
+      {
+        "casilla": "Carta SEC",
+        "evento": "Cambió de estado (en_curso → completado)",
+        "quien": "Sin acción pendiente (completada)",
+        "fecha_limite": "-"
+      },
+      {
+        "casilla": "Plan Ener Gx",
+        "evento": "Avanzó de etapa",
+        "quien": "Esperando respuesta/revisión del Coordinador (CEN)",
+        "fecha_limite": "17-12-2026"
+      }
+    ]
   }
 ]

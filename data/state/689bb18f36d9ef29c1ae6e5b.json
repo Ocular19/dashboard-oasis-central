@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-02T18:45:18.859718+00:00",
+  "fetched_at": "2026-12-03T03:31:10.929163+00:00",
   "name": "BESS Gran Teno",
   "correlativo": 5692,
-  "completition_status": 81,
+  "completition_status": 84,
   "completition_pes": 97,
   "service_estimate_date": "2026-09-07T00:00:00",
   "operative_estimate_date": "2026-12-16T00:00:00",
@@ -245,7 +245,7 @@
     },
     "req5d4c9a3d36d9ef7615c07cfb": {
       "text": "IT PES",
-      "state": "en_curso",
+      "state": "completado",
       "is_container": false
     },
     "req606a67e336d9ef1a2254f2f7": {
@@ -346,13 +346,6 @@
         "Listado de Requerimientos\n0%\n'PORTAL DE PAGOS\nEncargado: Departamento Conexiones\nI.1\nIncorporación a la Plataforma Portal de Pagos\n¿Qué estoy viendo?\n\nDescripción\n\nIncorporación de la Empresa a la Plataforma Portal de Pagos (Solo si no es Coordinada)\n\nEstado: Esta tarea está pendiente.\n\nResponsable\n\nPlazo\n\n15 días hábiles\n\nFecha límite\n\n16-10-2026\n\nHistorial de movimientos"
       ]
     },
-    "req5d4c9a3d36d9ef7615c07cfb": {
-      "casilla": "IT PES",
-      "parent_group": "OTROS EO",
-      "sub_panels": [
-        "Listado de Requerimientos\n50%\n'INFOTÉCNICA PARA PES\nEncargado: DAIT\nI.1\nSolicitud de revisión de información técnica\nI.1\nRevisión de Información Técnica\n¿Qué estoy viendo?\n\nDescripción\n\nRevisión de información técnica cargada en la plataforma de IT\n\nEstado: Esta tarea está pendiente.\n\nResponsable\n\nPlazo\n\n15 días hábiles\n\nFecha límite\n\n02-12-2026\n\nDepende de\n\nSolicitud de revisión de información técnica\nHistorial de movimientos"
-      ]
-    },
     "req606a67e336d9ef1a2254f2f7": {
       "casilla": "IT PES (inv)",
       "parent_group": "OTROS EO",
@@ -442,7 +435,6 @@
     "req665604b236d9ef441648202b|La Empresa solicitante debe hacer envío del plan de Energización de acuerdo al AT.": "2026-09-03T08:40:23.433263+00:00",
     "req60612d9936d9ef0e9752226b|Incorporación de la Empresa a la Plataforma REUC (Solo si no es Coordinada)": "2026-09-24T19:37:42.965141+00:00",
     "req60612e0736d9ef1fc3814808|Incorporación de la Empresa a la Plataforma Portal de Pagos (Solo si no es Coordinada)": "2026-09-24T19:37:42.965152+00:00",
-    "req5d4c9a3d36d9ef7615c07cfb|Revisión de información técnica cargada en la plataforma de IT": "2026-11-11T19:18:26.835967+00:00",
     "req5d4da9c336d9ef761837419c|La Empresa Solicitante debe enviar antecedentes para la declaración de Costos Variables Combustibles y No Combustibles": "2026-09-24T19:37:42.965179+00:00",
     "req5d4da87e36d9ef76183739c3|La Empresa Solicitante debe enviar un informe y la base de datos para la Validación del Modelo Dinámico": "2026-09-24T19:37:42.965187+00:00",
     "req5d4da5d136d9ef761837315b|La Empresa Solicitante debe cargar la carta y constancia de envío del sistema de correspondencia del Coordinador, mediante la cual envían el Informe de Potencia Máxima en unidades generadoras.": "2026-09-24T19:37:42.965196+00:00",
@@ -454,5 +446,10 @@
     "req66aa9eb736d9ef1e8786a646|La Empresa Solicitante debe cargar la carta y constancia de envío del sistema de correspondencia del Coordinador, mediante la cual envían el Informe Técnico de Verificación de Prestación de SSCC de la instalación.": "2026-09-24T19:37:42.965249+00:00",
     "req6a15c8b636d9ef7d59878e93|Carga de carta de solicitud de revisión de Modelo OEM en EMTP (software de simulación de referencia utilizado por el Coordinador), enviado previamente por sistema de correspondencia (Macro materia: Estudios e Informes / Micro materia: Modelos EMTP) con carácter confidencial. Información de referencia: Título 5 AT-IBR 2026; Procedimiento Interno de Modelación y Homologación de Instalaciones del SEN; Guía Técnica de Aplicación Modelo EMT": "2026-09-24T19:37:42.965269+00:00"
   },
-  "avance_prev": {}
+  "avance_prev": {
+    "completition_status": {
+      "antes": 81,
+      "changed_at": "2026-12-03T03:31:10.929651+00:00"
+    }
+  }
 }
