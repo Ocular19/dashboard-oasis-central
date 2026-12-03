@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-11-30T20:51:41.807349+00:00",
-    "changes": [
-      "Casilla 'Carta SEC' cambió de estado: completado -> en_curso",
-      "'Carta SEC': nuevo pendiente — Esperando que Grenergy cargue un documento (fecha límite 01-12-2026).",
-      "Avance general del proyecto: 81% → 80%.",
-      "Avance de requisitos para inicio de PES: 98% → 97%."
-    ]
-  },
-  {
     "timestamp": "2026-12-01T22:18:37.798056+00:00",
     "changes": [
       "Casilla 'Cronograma' cambió de estado: en_curso -> completado",
