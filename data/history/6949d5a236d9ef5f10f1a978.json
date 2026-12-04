@@ -1,13 +1,5 @@
 [
   {
-    "timestamp": "2026-12-01T22:18:30.656391+00:00",
-    "changes": [
-      "Casilla 'Pronósticos' cambió de estado: en_curso -> completado",
-      "Avance general del proyecto: 79% → 80%.",
-      "Avance de requisitos para inicio de PES: 97% → 98%."
-    ]
-  },
-  {
     "timestamp": "2026-12-03T03:30:44.729141+00:00",
     "changes": [
       "Casilla 'REUC' cambió de estado: pendiente -> en_curso",

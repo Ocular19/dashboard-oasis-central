@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T20:22:13.792797+00:00",
+  "fetched_at": "2026-12-04T22:51:09.660804+00:00",
   "name": "PFV BESS Planchón",
   "correlativo": 5442,
   "completition_status": 80,
@@ -366,14 +366,5 @@
     "req64e3afeb36d9ef23190ab0a4|Solicitud de Revisión de Pruebas End to End": "2026-11-26T20:58:40.019843+00:00",
     "req5d4da9c336d9ef761837419c|La Empresa Solicitante debe enviar antecedentes para la declaración de Costos Variables Combustibles y No Combustibles": "2026-11-26T20:58:40.019852+00:00"
   },
-  "avance_prev": {
-    "completition_status": {
-      "antes": 79,
-      "changed_at": "2026-12-01T22:18:30.655754+00:00"
-    },
-    "completition_pes": {
-      "antes": 97,
-      "changed_at": "2026-12-01T22:18:30.655758+00:00"
-    }
-  }
+  "avance_prev": {}
 }
