@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-09T08:09:16.860021+00:00",
+  "fetched_at": "2026-12-09T17:41:49.343889+00:00",
   "name": "NI BESS Tamango ",
   "correlativo": 6092,
   "completition_status": 81,
   "completition_pes": 99,
-  "service_estimate_date": "2026-12-04T00:00:00",
-  "operative_estimate_date": "2027-03-15T00:00:00",
+  "service_estimate_date": "2026-12-09T00:00:00",
+  "operative_estimate_date": "2027-03-14T00:00:00",
   "reception_date": "2026-02-16T00:00:00",
   "boxes": {
     "req5a5ebdc901447e4bfc0aa6e3": {
@@ -284,7 +284,7 @@
       "casilla": "Plan Ener Gx",
       "parent_group": "OTROS PES",
       "sub_panels": [
-        "Listado de Requerimientos\n75%\nPLAN DE ENERGIZACIÓN GENERACIÓN\nEncargado: Departamento Conexiones\nI.2\nRecepción plan de energización Generación\nI.2\nRevisión Plan de Energización Generación\n¿Qué estoy viendo?\n\nDescripción\n\nEl coordinador emitirá su aprobación u observaciones al documento\n\nEstado: Esta tarea está pendiente.\n\nArchivo(s):\n\n\n\nResponsable\n\nPlazo\n\n10 días hábiles\n\nFecha límite\n\n17-12-2026\n\nDepende de\n\nRecepción plan de energización Generación\nHistorial de movimientos"
+        "Listado de Requerimientos\n83%\nPLAN DE ENERGIZACIÓN GENERACIÓN\nEncargado: Departamento Conexiones\nI.3\nRecepción plan de energización Generación\nI.3\nRevisión Plan de Energización Generación\n¿Qué estoy viendo?\n\nDescripción\n\nEl coordinador emitirá su aprobación u observaciones al documento\n\nEstado: Esta tarea está pendiente.\n\nArchivo(s):\n\n\n\nResponsable\n\nPlazo\n\n10 días hábiles\n\nFecha límite\n\n23-12-2026\n\nDepende de\n\nRecepción plan de energización Generación\nHistorial de movimientos"
       ]
     }
   },
