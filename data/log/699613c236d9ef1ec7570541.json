@@ -1,28 +1,5 @@
 [
   {
-    "timestamp": "2026-11-04T19:27:36.952972+00:00",
-    "changes": [
-      "Casilla 'Cronograma' cambió de estado: completado -> en_curso",
-      "'Cronograma': nuevo pendiente — Esperando que Grenergy cargue un documento (fecha límite 05-11-2026).",
-      "Avance general del proyecto: 78% → 77%.",
-      "Avance de requisitos para inicio de PES: 95% → 94%."
-    ],
-    "alerts": [
-      {
-        "casilla": "Cronograma",
-        "evento": "Cambió de estado (completado → en_curso)",
-        "quien": "Esperando que Grenergy cargue un documento",
-        "fecha_limite": "05-11-2026"
-      },
-      {
-        "casilla": "Cronograma",
-        "evento": "Nuevo pendiente",
-        "quien": "Esperando que Grenergy cargue un documento",
-        "fecha_limite": "05-11-2026"
-      }
-    ]
-  },
-  {
     "timestamp": "2026-11-11T00:28:26.283724+00:00",
     "changes": [
       "Casilla 'Prot P' cambió de estado: en_curso -> completado",
@@ -187,5 +164,187 @@
       "Fecha estimada de Entrada en Operación: 2027-03-15T00:00:00 → 2027-03-14T00:00:00."
     ],
     "alerts": []
+  },
+  {
+    "timestamp": "2026-12-10T19:19:25.885106+00:00",
+    "changes": [
+      "Casilla 'IT PES' cambió de estado: pendiente -> en_curso",
+      "Casilla 'PO E' cambió de estado: pendiente -> en_curso",
+      "Casilla 'CVNC' cambió de estado: pendiente -> en_curso",
+      "Casilla 'VMD' cambió de estado: pendiente -> en_curso",
+      "Casilla 'REQUERIMIENTOS DE CONVERTIDORES' cambió de estado: pendiente -> en_curso",
+      "Casilla 'Modelos EMT' cambió de estado: pendiente -> en_curso",
+      "Casilla 'PMax' cambió de estado: pendiente -> en_curso",
+      "Casilla 'PPyD' cambió de estado: pendiente -> en_curso",
+      "Casilla 'MT' cambió de estado: pendiente -> en_curso",
+      "Casilla 'CPF' cambió de estado: pendiente -> en_curso",
+      "Casilla 'CSF' cambió de estado: pendiente -> en_curso",
+      "Casilla 'CTF' cambió de estado: pendiente -> en_curso",
+      "Casilla 'CT' cambió de estado: pendiente -> en_curso",
+      "'IT PES': nuevo pendiente — Esperando respuesta/revisión del Coordinador (CEN) (fecha límite 11-11-2026).",
+      "'PO E': nuevo pendiente — Esperando que Grenergy cargue un documento (fecha límite 11-12-2026).",
+      "'CVNC': nuevo pendiente — Esperando que Grenergy cargue un documento (fecha límite 11-12-2026).",
+      "'VMD': nuevo pendiente — Esperando que Grenergy cargue un documento (fecha límite 11-12-2026).",
+      "'Modelos EMT': nuevo pendiente — Esperando respuesta/revisión del Coordinador (CEN) (fecha límite 11-12-2026).",
+      "'PMax': nuevo pendiente — Esperando que Grenergy cargue un documento (fecha límite 11-12-2026).",
+      "'PPyD': nuevo pendiente — Esperando que Grenergy cargue un documento (fecha límite 11-12-2026).",
+      "'MT': nuevo pendiente — Esperando que Grenergy cargue un documento (fecha límite 11-12-2026).",
+      "'CPF': nuevo pendiente — Esperando que Grenergy cargue un documento (fecha límite 11-12-2026).",
+      "'CSF': nuevo pendiente — Esperando que Grenergy cargue un documento (fecha límite 11-12-2026).",
+      "'CTF': nuevo pendiente — Esperando que Grenergy cargue un documento (fecha límite 11-12-2026).",
+      "'CT': nuevo pendiente — Esperando que Grenergy cargue un documento (fecha límite 11-12-2026)."
+    ],
+    "alerts": [
+      {
+        "casilla": "IT PES",
+        "evento": "Cambió de estado (pendiente → en_curso)",
+        "quien": "Esperando respuesta/revisión del Coordinador (CEN)",
+        "fecha_limite": "11-11-2026"
+      },
+      {
+        "casilla": "PO E",
+        "evento": "Cambió de estado (pendiente → en_curso)",
+        "quien": "Esperando que Grenergy cargue un documento",
+        "fecha_limite": "11-12-2026"
+      },
+      {
+        "casilla": "CVNC",
+        "evento": "Cambió de estado (pendiente → en_curso)",
+        "quien": "Esperando que Grenergy cargue un documento",
+        "fecha_limite": "11-12-2026"
+      },
+      {
+        "casilla": "VMD",
+        "evento": "Cambió de estado (pendiente → en_curso)",
+        "quien": "Esperando que Grenergy cargue un documento",
+        "fecha_limite": "11-12-2026"
+      },
+      {
+        "casilla": "REQUERIMIENTOS DE CONVERTIDORES",
+        "evento": "Cambió de estado (pendiente → en_curso)",
+        "quien": "Sin acción pendiente (completada)",
+        "fecha_limite": "-"
+      },
+      {
+        "casilla": "Modelos EMT",
+        "evento": "Cambió de estado (pendiente → en_curso)",
+        "quien": "Esperando respuesta/revisión del Coordinador (CEN)",
+        "fecha_limite": "11-12-2026"
+      },
+      {
+        "casilla": "PMax",
+        "evento": "Cambió de estado (pendiente → en_curso)",
+        "quien": "Esperando que Grenergy cargue un documento",
+        "fecha_limite": "11-12-2026"
+      },
+      {
+        "casilla": "PPyD",
+        "evento": "Cambió de estado (pendiente → en_curso)",
+        "quien": "Esperando que Grenergy cargue un documento",
+        "fecha_limite": "11-12-2026"
+      },
+      {
+        "casilla": "MT",
+        "evento": "Cambió de estado (pendiente → en_curso)",
+        "quien": "Esperando que Grenergy cargue un documento",
+        "fecha_limite": "11-12-2026"
+      },
+      {
+        "casilla": "CPF",
+        "evento": "Cambió de estado (pendiente → en_curso)",
+        "quien": "Esperando que Grenergy cargue un documento",
+        "fecha_limite": "11-12-2026"
+      },
+      {
+        "casilla": "CSF",
+        "evento": "Cambió de estado (pendiente → en_curso)",
+        "quien": "Esperando que Grenergy cargue un documento",
+        "fecha_limite": "11-12-2026"
+      },
+      {
+        "casilla": "CTF",
+        "evento": "Cambió de estado (pendiente → en_curso)",
+        "quien": "Esperando que Grenergy cargue un documento",
+        "fecha_limite": "11-12-2026"
+      },
+      {
+        "casilla": "CT",
+        "evento": "Cambió de estado (pendiente → en_curso)",
+        "quien": "Esperando que Grenergy cargue un documento",
+        "fecha_limite": "11-12-2026"
+      },
+      {
+        "casilla": "IT PES",
+        "evento": "Nuevo pendiente",
+        "quien": "Esperando respuesta/revisión del Coordinador (CEN)",
+        "fecha_limite": "11-11-2026"
+      },
+      {
+        "casilla": "PO E",
+        "evento": "Nuevo pendiente",
+        "quien": "Esperando que Grenergy cargue un documento",
+        "fecha_limite": "11-12-2026"
+      },
+      {
+        "casilla": "CVNC",
+        "evento": "Nuevo pendiente",
+        "quien": "Esperando que Grenergy cargue un documento",
+        "fecha_limite": "11-12-2026"
+      },
+      {
+        "casilla": "VMD",
+        "evento": "Nuevo pendiente",
+        "quien": "Esperando que Grenergy cargue un documento",
+        "fecha_limite": "11-12-2026"
+      },
+      {
+        "casilla": "Modelos EMT",
+        "evento": "Nuevo pendiente",
+        "quien": "Esperando respuesta/revisión del Coordinador (CEN)",
+        "fecha_limite": "11-12-2026"
+      },
+      {
+        "casilla": "PMax",
+        "evento": "Nuevo pendiente",
+        "quien": "Esperando que Grenergy cargue un documento",
+        "fecha_limite": "11-12-2026"
+      },
+      {
+        "casilla": "PPyD",
+        "evento": "Nuevo pendiente",
+        "quien": "Esperando que Grenergy cargue un documento",
+        "fecha_limite": "11-12-2026"
+      },
+      {
+        "casilla": "MT",
+        "evento": "Nuevo pendiente",
+        "quien": "Esperando que Grenergy cargue un documento",
+        "fecha_limite": "11-12-2026"
+      },
+      {
+        "casilla": "CPF",
+        "evento": "Nuevo pendiente",
+        "quien": "Esperando que Grenergy cargue un documento",
+        "fecha_limite": "11-12-2026"
+      },
+      {
+        "casilla": "CSF",
+        "evento": "Nuevo pendiente",
+        "quien": "Esperando que Grenergy cargue un documento",
+        "fecha_limite": "11-12-2026"
+      },
+      {
+        "casilla": "CTF",
+        "evento": "Nuevo pendiente",
+        "quien": "Esperando que Grenergy cargue un documento",
+        "fecha_limite": "11-12-2026"
+      },
+      {
+        "casilla": "CT",
+        "evento": "Nuevo pendiente",
+        "quien": "Esperando que Grenergy cargue un documento",
+        "fecha_limite": "11-12-2026"
+      }
+    ]
   }
 ]

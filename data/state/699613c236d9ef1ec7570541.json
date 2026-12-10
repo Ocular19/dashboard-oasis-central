@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T11:43:27.827381+00:00",
+  "fetched_at": "2026-12-10T19:19:25.883340+00:00",
   "name": "NI BESS Tamango ",
   "correlativo": 6092,
   "completition_status": 81,
@@ -195,82 +195,82 @@
     },
     "req60478dea36d9ef42935ee7d1": {
       "text": "OTROS EO",
-      "state": "pendiente",
+      "state": "en_curso",
       "is_container": true
     },
     "req5d4c9a3d36d9ef7615c07cfb": {
       "text": "IT PES",
-      "state": "pendiente",
+      "state": "en_curso",
       "is_container": false
     },
     "req5d4da16b36d9ef76172b5bc4": {
       "text": "PO E",
-      "state": "pendiente",
+      "state": "en_curso",
       "is_container": false
     },
     "req5d4da9c336d9ef761837419c": {
       "text": "CVNC",
-      "state": "pendiente",
+      "state": "en_curso",
       "is_container": false
     },
     "req5d4da87e36d9ef76183739c3": {
       "text": "VMD",
-      "state": "pendiente",
+      "state": "en_curso",
       "is_container": false
     },
     "req6a173dcf36d9ef4dfd2e68fc": {
       "text": "REQUERIMIENTOS DE CONVERTIDORES",
-      "state": "pendiente",
+      "state": "en_curso",
       "is_container": false
     },
     "req6a15c8b636d9ef7d59878e93": {
       "text": "Modelos EMT",
-      "state": "pendiente",
+      "state": "en_curso",
       "is_container": false
     },
     "req600f044436d9ef327f0765cb": {
       "text": "PARÁMETROS DE GENERACIÓN",
-      "state": "pendiente",
+      "state": "en_curso",
       "is_container": true
     },
     "req5d4da5d136d9ef761837315b": {
       "text": "PMax",
-      "state": "pendiente",
+      "state": "en_curso",
       "is_container": false
     },
     "req5d4da62e36d9ef76172b6c08": {
       "text": "PPyD",
-      "state": "pendiente",
+      "state": "en_curso",
       "is_container": false
     },
     "req5d4da56936d9ef7615c580e4": {
       "text": "MT",
-      "state": "pendiente",
+      "state": "en_curso",
       "is_container": false
     },
     "req66aa9b6636d9ef2cbc857076": {
       "text": "SERVICIOS COMPLEMENTARIOS",
-      "state": "pendiente",
+      "state": "en_curso",
       "is_container": true
     },
     "req66a1293a36d9ef1e87f16cb7": {
       "text": "CPF",
-      "state": "pendiente",
+      "state": "en_curso",
       "is_container": false
     },
     "req66aa9e5b36d9ef1e1621a92d": {
       "text": "CSF",
-      "state": "pendiente",
+      "state": "en_curso",
       "is_container": false
     },
     "req66aa9e7a36d9ef2cbc86bb1b": {
       "text": "CTF",
-      "state": "pendiente",
+      "state": "en_curso",
       "is_container": false
     },
     "req66aa9eb736d9ef1e8786a646": {
       "text": "CT",
-      "state": "pendiente",
+      "state": "en_curso",
       "is_container": false
     },
     "req6596ce4a36d9ef6d386a9702": {
@@ -286,10 +286,113 @@
       "sub_panels": [
         "Listado de Requerimientos\n83%\nPLAN DE ENERGIZACIÓN GENERACIÓN\nEncargado: Departamento Conexiones\nI.3\nRecepción plan de energización Generación\nI.3\nRevisión Plan de Energización Generación\n¿Qué estoy viendo?\n\nDescripción\n\nEl coordinador emitirá su aprobación u observaciones al documento\n\nEstado: Esta tarea está pendiente.\n\nArchivo(s):\n\n\n\nResponsable\n\nPlazo\n\n10 días hábiles\n\nFecha límite\n\n23-12-2026\n\nDepende de\n\nRecepción plan de energización Generación\nHistorial de movimientos"
       ]
+    },
+    "req5d4c9a3d36d9ef7615c07cfb": {
+      "casilla": "IT PES",
+      "parent_group": "OTROS EO",
+      "sub_panels": [
+        "Listado de Requerimientos\n0%\n'INFOTÉCNICA PARA PES\nEncargado: DAIT\nI.1\nSolicitud de revisión de información técnica\nI.1\nRevisión de Información Técnica\n¿Qué estoy viendo?\n\nDescripción\n\nPara solicitar revisión de Información Tecnica se debe cumplir con los porcentajes de Completitud minimos solicitados en el ANIT. Una vez revisada la información se procedera de acuerdo a lo informado en los documentos de revisión de la Información Técnica. Para solicitar una nueva revisión, se debe incluir una Minuta de Respuestas a las Observaciones emitidas por el Coordinador.\n\nEstado: Esta tarea está pendiente.\n\nResponsable\n\nGLS\n\nPlazo\n\n1 días hábiles\n\nFecha límite\n\n11-11-2026\n\nHistorial de movimientos"
+      ]
+    },
+    "req5d4da16b36d9ef76172b5bc4": {
+      "casilla": "PO E",
+      "parent_group": "OTROS EO",
+      "sub_panels": [
+        "Listado de Requerimientos\n0%\n'PRINT OUT DE RELÉS EXISTENTES\nEncargado: DAOP\nI.1\nSolicitud de Revisión de Print Out existentes\nI.1\nRevisión de Print Out existente\n¿Qué estoy viendo?\n\nDescripción\n\nSolicitud de revisión de Print Out de Relés existentes modificados.\n\nEstado: Esta tarea está pendiente.\n\nResponsable\n\nGLS\n\nPlazo\n\n1 días hábiles\n\nFecha límite\n\n11-12-2026\n\nHistorial de movimientos"
+      ]
+    },
+    "req5d4da9c336d9ef761837419c": {
+      "casilla": "CVNC",
+      "parent_group": "OTROS EO",
+      "sub_panels": [
+        "Listado de Requerimientos\n0%\n'DECLARACIÓN DE CVC-CVNC\nEncargado: Departamento Conexiones\nI.1\nRecepción de antecedentes para la declaración de CVC-CVNC\nI.1\nRevisión de antecedentes para la declaración de CVC-CVNC\n¿Qué estoy viendo?\n\nDescripción\n\nLa Empresa Solicitante debe enviar antecedentes para la declaración de Costos Variables Combustibles y No Combustibles\n\nEstado: Esta tarea está pendiente.\n\nResponsable\n\nGLS\n\nPlazo\n\n1 días hábiles\n\nFecha límite\n\n11-12-2026\n\nHistorial de movimientos"
+      ]
+    },
+    "req5d4da87e36d9ef76183739c3": {
+      "casilla": "VMD",
+      "parent_group": "OTROS EO",
+      "sub_panels": [
+        "Listado de Requerimientos\n0%\n'VALIDACIÓN DE MODELO DINÁMICO\nEncargado: Departamento de Modelación y Aplicaciones EMS\nI.1\nRecepción de informe VMD\nI.1\nRevisión de VMD\n¿Qué estoy viendo?\n\nDescripción\n\nLa Empresa Solicitante debe enviar un informe y la base de datos para la Validación del Modelo Dinámico\n\nEstado: Esta tarea está pendiente.\n\nResponsable\n\nGLS\n\nPlazo\n\n1 días hábiles\n\nFecha límite\n\n11-12-2026\n\nHistorial de movimientos"
+      ]
+    },
+    "req6a173dcf36d9ef4dfd2e68fc": {
+      "casilla": "REQUERIMIENTOS DE CONVERTIDORES",
+      "parent_group": null,
+      "sub_panels": [
+        "Listado de Requerimientos\n0%\n*REQUERIMIENTOS DE CONVERTIDORES\nEncargado: Departamento Conexiones\nI.1\nGrupo de Requerimientos\n¿Qué estoy viendo?\n\nDescripción\n\nGrupo de Requerimientos\n\nEstado: Esta tarea está pendiente.\n\nResponsable\n\nPlazo\n\n150 días hábiles\n\nFecha límite\n\n19-07-2027\n\nHistorial de movimientos"
+      ]
+    },
+    "req6a15c8b636d9ef7d59878e93": {
+      "casilla": "Modelos EMT",
+      "parent_group": null,
+      "sub_panels": [
+        "Listado de Requerimientos\n0%\nMODELOS EMT (TRANSITORIOS ELECTROMAGNÉTICOS)\nEncargado: Departamento Conexiones\nI.1\nSolicitud de Revisión de Modelos EMT\nI.1\nResultado de Revisión de Modelos EMT\n¿Qué estoy viendo?\n\nDescripción\n\nCarga de carta de solicitud de revisión de Modelo OEM en EMTP (software de simulación de referencia utilizado por el Coordinador), enviado previamente por sistema de correspondencia (Macro materia: Estudios e Informes / Micro materia: Modelos EMTP) con carácter confidencial. Información de referencia: Título 5 AT-IBR 2026; Procedimiento Interno de Modelación y Homologación de Instalaciones del SEN; Guía Técnica de Aplicación Modelo EMT\n\nEstado: Esta tarea está pendiente.\n\nResponsable\n\nGLS\n\nPlazo\n\n1 días hábiles\n\nFecha límite\n\n11-12-2026\n\nHistorial de movimientos"
+      ]
+    },
+    "req5d4da5d136d9ef761837315b": {
+      "casilla": "PMax",
+      "parent_group": "PARÁMETROS DE GENERACIÓN",
+      "sub_panels": [
+        "Listado de Requerimientos\n0%\n'INFORME DE POTENCIA MÁXIMA EN UNIDADES GENERADORAS\nEncargado: DCO\nI.1\nCarta de envío al Coordinador del Informe Pmax\nI.1\nCarta de Admisibilidad Informe\n¿Qué estoy viendo?\n\nDescripción\n\nLa Empresa Solicitante debe cargar la carta y constancia de envío del sistema de correspondencia del Coordinador, mediante la cual envían el Informe de Potencia Máxima en unidades generadoras.\n\nEstado: Esta tarea está pendiente.\n\nResponsable\n\nGLS\n\nPlazo\n\n1 días hábiles\n\nFecha límite\n\n11-12-2026\n\nHistorial de movimientos"
+      ]
+    },
+    "req5d4da62e36d9ef76172b6c08": {
+      "casilla": "PPyD",
+      "parent_group": "PARÁMETROS DE GENERACIÓN",
+      "sub_panels": [
+        "Listado de Requerimientos\n0%\n'INFORME DE PARÁMETROS PROCESOS DE PARTIDA Y DETENCIÓN DE UNIDADES GENERADORAS\nEncargado: DCO\nI.1\nCarta de envío al Coordinador del Informe PPyD\nI.1\nCarta de admisibilidad del informe\n¿Qué estoy viendo?\n\nDescripción\n\nLa Empresa Solicitante debe cargar la carta y constancia de envío del sistema de correspondencia del Coordinador, mediante la cual envían el Informe de Parámetros procesos de Partida y Detención de unidades generadoras.\n\nEstado: Esta tarea está pendiente.\n\nResponsable\n\nGLS\n\nPlazo\n\n1 días hábiles\n\nFecha límite\n\n11-12-2026\n\nHistorial de movimientos"
+      ]
+    },
+    "req5d4da56936d9ef7615c580e4": {
+      "casilla": "MT",
+      "parent_group": "PARÁMETROS DE GENERACIÓN",
+      "sub_panels": [
+        "Listado de Requerimientos\n0%\n'INFORME DE DETERMINACIÓN DE MÍNIMOS TÉCNICOS EN UNIDADES GENERADORAS\nEncargado: DCO\nI.1\nCarta de envío al Coordinador del Informe MT\nI.1\nCarta de Admisibilidad Informe\n¿Qué estoy viendo?\n\nDescripción\n\nLa Empresa Solicitante debe cargar la carta y constancia de envío del sistema de correspondencia del Coordinador, mediante la cual envían el Informe de Determinación de Mínimos Técnicos en unidades generadoras\n\nEstado: Esta tarea está pendiente.\n\nResponsable\n\nGLS\n\nPlazo\n\n1 días hábiles\n\nFecha límite\n\n11-12-2026\n\nHistorial de movimientos"
+      ]
+    },
+    "req66a1293a36d9ef1e87f16cb7": {
+      "casilla": "CPF",
+      "parent_group": "SERVICIOS COMPLEMENTARIOS",
+      "sub_panels": [
+        "Listado de Requerimientos\n0%\nCONTROL PRIMARIO DE FRECUENCIA\nEncargado: DCO\nI.1\nRecepción carta y constancia de envío de SSCC\nI.1\nRevisión de carta y constancia de envío de SSCC\n¿Qué estoy viendo?\n\nDescripción\n\nLa Empresa Solicitante debe cargar la carta y constancia de envío del sistema de correspondencia del Coordinador, mediante la cual envían el Informe Técnico de Verificación de Prestación de SSCC de la instalación.\n\nEstado: Esta tarea está pendiente.\n\nResponsable\n\nGLS\n\nPlazo\n\n1 días hábiles\n\nFecha límite\n\n11-12-2026\n\nHistorial de movimientos"
+      ]
+    },
+    "req66aa9e5b36d9ef1e1621a92d": {
+      "casilla": "CSF",
+      "parent_group": "SERVICIOS COMPLEMENTARIOS",
+      "sub_panels": [
+        "Listado de Requerimientos\n0%\nCONTROL SECUNDARIO DE FRECUENCIA\nEncargado: Departamento de Modelación y Aplicaciones EMS\nI.1\nRecepción carta y constancia de envío de SSCC\nI.1\nRevisión de carta y constancia de envío de SSCC\n¿Qué estoy viendo?\n\nDescripción\n\nLa Empresa Solicitante debe cargar la carta y constancia de envío del sistema de correspondencia del Coordinador, mediante la cual envían el Informe Técnico de Verificación de Prestación de SSCC de la instalación.\n\nEstado: Esta tarea está pendiente.\n\nResponsable\n\nGLS\n\nPlazo\n\n1 días hábiles\n\nFecha límite\n\n11-12-2026\n\nHistorial de movimientos"
+      ]
+    },
+    "req66aa9e7a36d9ef2cbc86bb1b": {
+      "casilla": "CTF",
+      "parent_group": "SERVICIOS COMPLEMENTARIOS",
+      "sub_panels": [
+        "Listado de Requerimientos\n0%\nCONTROL TERCIARIO DE FRECUENCIA\nEncargado: DCO\nI.1\nRecepción carta y constancia de envío de SSCC\nI.1\nRevisión de carta y constancia de envío de SSCC\n¿Qué estoy viendo?\n\nDescripción\n\nLa Empresa Solicitante debe cargar la carta y constancia de envío del sistema de correspondencia del Coordinador, mediante la cual envían el Informe Técnico de Verificación de Prestación de SSCC de la instalación.\n\nEstado: Esta tarea está pendiente.\n\nResponsable\n\nGLS\n\nPlazo\n\n1 días hábiles\n\nFecha límite\n\n11-12-2026\n\nHistorial de movimientos"
+      ]
+    },
+    "req66aa9eb736d9ef1e8786a646": {
+      "casilla": "CT",
+      "parent_group": "SERVICIOS COMPLEMENTARIOS",
+      "sub_panels": [
+        "Listado de Requerimientos\n0%\nCONTROL DE TENSIÓN\nEncargado: DCO\nI.1\nRecepción carta y constancia de envío de SSCC\nI.1\nRevisión de carta y constancia de envío de SSCC\n¿Qué estoy viendo?\n\nDescripción\n\nLa Empresa Solicitante debe cargar la carta y constancia de envío del sistema de correspondencia del Coordinador, mediante la cual envían el Informe Técnico de Verificación de Prestación de SSCC de la instalación.\n\nEstado: Esta tarea está pendiente.\n\nResponsable\n\nGLS\n\nPlazo\n\n1 días hábiles\n\nFecha límite\n\n11-12-2026\n\nHistorial de movimientos"
+      ]
     }
   },
   "first_seen": {
-    "req665604b236d9ef441648202b|El coordinador emitirá su aprobación u observaciones al documento": "2026-12-03T03:30:51.355505+00:00"
+    "req665604b236d9ef441648202b|El coordinador emitirá su aprobación u observaciones al documento": "2026-12-03T03:30:51.355505+00:00",
+    "req5d4c9a3d36d9ef7615c07cfb|Para solicitar revisión de Información Tecnica se debe cumplir con los porcentajes de Completitud minimos solicitados en el ANIT. Una vez revisada la información se procedera de acuerdo a lo informado en los documentos de revisión de la Información Técnica. Para solicitar una nueva revisión, se debe incluir una Minuta de Respuestas a las Observaciones emitidas por el Coordinador.": "2026-12-10T19:19:25.883780+00:00",
+    "req5d4da16b36d9ef76172b5bc4|Solicitud de revisión de Print Out de Relés existentes modificados.": "2026-12-10T19:19:25.883790+00:00",
+    "req5d4da9c336d9ef761837419c|La Empresa Solicitante debe enviar antecedentes para la declaración de Costos Variables Combustibles y No Combustibles": "2026-12-10T19:19:25.883799+00:00",
+    "req5d4da87e36d9ef76183739c3|La Empresa Solicitante debe enviar un informe y la base de datos para la Validación del Modelo Dinámico": "2026-12-10T19:19:25.883836+00:00",
+    "req6a15c8b636d9ef7d59878e93|Carga de carta de solicitud de revisión de Modelo OEM en EMTP (software de simulación de referencia utilizado por el Coordinador), enviado previamente por sistema de correspondencia (Macro materia: Estudios e Informes / Micro materia: Modelos EMTP) con carácter confidencial. Información de referencia: Título 5 AT-IBR 2026; Procedimiento Interno de Modelación y Homologación de Instalaciones del SEN; Guía Técnica de Aplicación Modelo EMT": "2026-12-10T19:19:25.883858+00:00",
+    "req5d4da5d136d9ef761837315b|La Empresa Solicitante debe cargar la carta y constancia de envío del sistema de correspondencia del Coordinador, mediante la cual envían el Informe de Potencia Máxima en unidades generadoras.": "2026-12-10T19:19:25.883867+00:00",
+    "req5d4da62e36d9ef76172b6c08|La Empresa Solicitante debe cargar la carta y constancia de envío del sistema de correspondencia del Coordinador, mediante la cual envían el Informe de Parámetros procesos de Partida y Detención de unidades generadoras.": "2026-12-10T19:19:25.883876+00:00",
+    "req5d4da56936d9ef7615c580e4|La Empresa Solicitante debe cargar la carta y constancia de envío del sistema de correspondencia del Coordinador, mediante la cual envían el Informe de Determinación de Mínimos Técnicos en unidades generadoras": "2026-12-10T19:19:25.883885+00:00",
+    "req66a1293a36d9ef1e87f16cb7|La Empresa Solicitante debe cargar la carta y constancia de envío del sistema de correspondencia del Coordinador, mediante la cual envían el Informe Técnico de Verificación de Prestación de SSCC de la instalación.": "2026-12-10T19:19:25.883893+00:00",
+    "req66aa9e5b36d9ef1e1621a92d|La Empresa Solicitante debe cargar la carta y constancia de envío del sistema de correspondencia del Coordinador, mediante la cual envían el Informe Técnico de Verificación de Prestación de SSCC de la instalación.": "2026-12-10T19:19:25.883902+00:00",
+    "req66aa9e7a36d9ef2cbc86bb1b|La Empresa Solicitante debe cargar la carta y constancia de envío del sistema de correspondencia del Coordinador, mediante la cual envían el Informe Técnico de Verificación de Prestación de SSCC de la instalación.": "2026-12-10T19:19:25.883910+00:00",
+    "req66aa9eb736d9ef1e8786a646|La Empresa Solicitante debe cargar la carta y constancia de envío del sistema de correspondencia del Coordinador, mediante la cual envían el Informe Técnico de Verificación de Prestación de SSCC de la instalación.": "2026-12-10T19:19:25.883918+00:00"
   },
   "avance_prev": {}
 }
