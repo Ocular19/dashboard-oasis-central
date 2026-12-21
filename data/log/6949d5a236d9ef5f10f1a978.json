@@ -1,19 +1,5 @@
 [
   {
-    "timestamp": "2026-11-11T19:17:17.699799+00:00",
-    "changes": [
-      "'Plan Ener Gx': avanzó de etapa — ahora Esperando respuesta/revisión del Coordinador (CEN) (fecha límite 25-11-2026)."
-    ],
-    "alerts": [
-      {
-        "casilla": "Plan Ener Gx",
-        "evento": "Avanzó de etapa",
-        "quien": "Esperando respuesta/revisión del Coordinador (CEN)",
-        "fecha_limite": "25-11-2026"
-      }
-    ]
-  },
-  {
     "timestamp": "2026-11-24T19:21:38.888301+00:00",
     "changes": [
       "'Plan Ener Gx': avanzó de etapa — ahora Esperando que Grenergy cargue un documento (fecha límite 25-11-2026)."
@@ -119,5 +105,19 @@
       "Avance general del proyecto: 80% → 81%."
     ],
     "alerts": []
+  },
+  {
+    "timestamp": "2026-12-21T20:50:57.515899+00:00",
+    "changes": [
+      "'IT PES': avanzó de etapa — ahora Esperando respuesta/revisión del Coordinador (CEN) (fecha límite 13-01-2027)."
+    ],
+    "alerts": [
+      {
+        "casilla": "IT PES",
+        "evento": "Avanzó de etapa",
+        "quien": "Esperando respuesta/revisión del Coordinador (CEN)",
+        "fecha_limite": "13-01-2027"
+      }
+    ]
   }
 ]
