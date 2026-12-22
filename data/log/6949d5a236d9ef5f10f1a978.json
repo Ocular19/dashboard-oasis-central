@@ -119,5 +119,19 @@
         "fecha_limite": "13-01-2027"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-22T18:48:24.576046+00:00",
+    "changes": [
+      "'PO E': avanzó de etapa — ahora Esperando respuesta/revisión del Coordinador (CEN) (fecha límite 07-01-2027)."
+    ],
+    "alerts": [
+      {
+        "casilla": "PO E",
+        "evento": "Avanzó de etapa",
+        "quien": "Esperando respuesta/revisión del Coordinador (CEN)",
+        "fecha_limite": "07-01-2027"
+      }
+    ]
   }
 ]

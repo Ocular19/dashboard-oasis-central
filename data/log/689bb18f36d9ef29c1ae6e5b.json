@@ -1,19 +1,5 @@
 [
   {
-    "timestamp": "2026-11-11T19:18:26.837475+00:00",
-    "changes": [
-      "'IT PES': avanzó de etapa — ahora Esperando respuesta/revisión del Coordinador (CEN) (fecha límite 02-12-2026)."
-    ],
-    "alerts": [
-      {
-        "casilla": "IT PES",
-        "evento": "Avanzó de etapa",
-        "quien": "Esperando respuesta/revisión del Coordinador (CEN)",
-        "fecha_limite": "02-12-2026"
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-03T03:31:10.930704+00:00",
     "changes": [
       "Casilla 'IT PES' cambió de estado: en_curso -> completado",
@@ -25,6 +11,20 @@
         "evento": "Cambió de estado (en_curso → completado)",
         "quien": "Sin acción pendiente (completada)",
         "fecha_limite": "-"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-22T18:49:26.022764+00:00",
+    "changes": [
+      "'Modelos EMT': avanzó de etapa — ahora Esperando respuesta/revisión del Coordinador (CEN) (fecha límite 21-01-2027)."
+    ],
+    "alerts": [
+      {
+        "casilla": "Modelos EMT",
+        "evento": "Avanzó de etapa",
+        "quien": "Esperando respuesta/revisión del Coordinador (CEN)",
+        "fecha_limite": "21-01-2027"
       }
     ]
   }

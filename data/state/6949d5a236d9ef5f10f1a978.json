@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T15:35:36.027830+00:00",
+  "fetched_at": "2026-12-22T18:48:24.574761+00:00",
   "name": "PFV BESS Planchón",
   "correlativo": 5442,
   "completition_status": 81,
@@ -335,7 +335,7 @@
       "casilla": "PO E",
       "parent_group": "OTROS EO",
       "sub_panels": [
-        "Listado de Requerimientos\n0%\n'PRINT OUT DE RELÉS EXISTENTES\nEncargado: DAOP\nI.1\nSolicitud de Revisión de Print Out existentes\nI.1\nRevisión de Print Out existente\n¿Qué estoy viendo?\n\nDescripción\n\nSolicitud de revisión de Print Out de Relés existentes modificados.\n\nEstado: Esta tarea está pendiente.\n\nResponsable\n\nGRS\n\nPlazo\n\n1 días hábiles\n\nFecha límite\n\n27-11-2026\n\nHistorial de movimientos"
+        "Listado de Requerimientos\n50%\n'PRINT OUT DE RELÉS EXISTENTES\nEncargado: DAOP\nI.1\nSolicitud de Revisión de Print Out existentes\nI.1\nRevisión de Print Out existente\n¿Qué estoy viendo?\n\nDescripción\n\nObservaciones a los Print Out de Relés existentes modificados.\n\nEstado: Esta tarea está pendiente.\n\nResponsable\n\nPlazo\n\n10 días hábiles\n\nFecha límite\n\n07-01-2027\n\nDepende de\n\nSolicitud de Revisión de Print Out existentes\nHistorial de movimientos"
       ]
     },
     "req5d4da9c336d9ef761837419c": {
@@ -350,7 +350,7 @@
     "req665604b236d9ef441648202b|La Empresa solicitante debe hacer envío del plan de Energización de acuerdo al AT.": "2026-11-24T19:21:38.886778+00:00",
     "req60612d9936d9ef0e9752226b|Incorporación de la Empresa a la Plataforma REUC (Solo si no es Coordinada)": "2026-12-03T03:30:44.728326+00:00",
     "req5d4c9a3d36d9ef7615c07cfb|Revisión de información técnica cargada en la plataforma de IT": "2026-12-21T20:50:57.514887+00:00",
-    "req5d4da16b36d9ef76172b5bc4|Solicitud de revisión de Print Out de Relés existentes modificados.": "2026-11-26T20:58:40.019833+00:00",
+    "req5d4da16b36d9ef76172b5bc4|Observaciones a los Print Out de Relés existentes modificados.": "2026-12-22T18:48:24.574963+00:00",
     "req5d4da9c336d9ef761837419c|La Empresa Solicitante debe enviar antecedentes para la declaración de Costos Variables Combustibles y No Combustibles": "2026-11-26T20:58:40.019852+00:00"
   },
   "avance_prev": {}
