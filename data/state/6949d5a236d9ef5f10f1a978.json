@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T18:37:17.692862+00:00",
+  "fetched_at": "2026-12-28T22:00:27.168107+00:00",
   "name": "PFV BESS Planchón",
   "correlativo": 5442,
   "completition_status": 81,
@@ -35,7 +35,7 @@
     },
     "req69305a8936d9ef39241a3f4d": {
       "text": "ATRS",
-      "state": "pendiente",
+      "state": "en_curso",
       "is_container": false
     },
     "req60ad0d0d36d9ef44f12350ef": {
@@ -310,6 +310,13 @@
     }
   },
   "active_tasks": {
+    "req69305a8936d9ef39241a3f4d": {
+      "casilla": "ATRS",
+      "parent_group": null,
+      "sub_panels": [
+        "Listado de Requerimientos\n0%\nREQUERIMIENTOS SÍSMICOS\nEncargado: Dpto. Estándares y Normativa\nI.1\nSolicitud de Revisión de Requisitos Sísmicos\nI.1\nRevisión de Requisitos Sísmicos\n¿Qué estoy viendo?\n\nDescripción\n\nLa Empresa Solicitante deberá enviar a revisión los estudios, ensayos, planos y antecedentes que permitan verificar el cumplimiento del Anexo Técnico de Requisitos Sísmicos para Instalaciones Eléctricas de Alta Tensión.\n\nEstado: Esta tarea está pendiente.\n\nResponsable\n\nGRS\n\nPlazo\n\n1 días hábiles\n\nFecha límite\n\n29-12-2026\n\nHistorial de movimientos"
+      ]
+    },
     "req665604b236d9ef441648202b": {
       "casilla": "Plan Ener Gx",
       "parent_group": "OTROS PES",
@@ -347,6 +354,7 @@
     }
   },
   "first_seen": {
+    "req69305a8936d9ef39241a3f4d|La Empresa Solicitante deberá enviar a revisión los estudios, ensayos, planos y antecedentes que permitan verificar el cumplimiento del Anexo Técnico de Requisitos Sísmicos para Instalaciones Eléctricas de Alta Tensión.": "2026-12-28T22:00:27.168288+00:00",
     "req665604b236d9ef441648202b|La Empresa solicitante debe hacer envío del plan de Energización de acuerdo al AT.": "2026-11-24T19:21:38.886778+00:00",
     "req60612d9936d9ef0e9752226b|Incorporación de la Empresa a la Plataforma REUC (Solo si no es Coordinada)": "2026-12-03T03:30:44.728326+00:00",
     "req5d4c9a3d36d9ef7615c07cfb|Revisión de información técnica cargada en la plataforma de IT": "2026-12-21T20:50:57.514887+00:00",

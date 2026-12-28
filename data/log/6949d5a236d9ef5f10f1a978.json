@@ -133,5 +133,26 @@
         "fecha_limite": "07-01-2027"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-28T22:00:27.169273+00:00",
+    "changes": [
+      "Casilla 'ATRS' cambió de estado: pendiente -> en_curso",
+      "'ATRS': nuevo pendiente — Esperando que Grenergy cargue un documento (fecha límite 29-12-2026)."
+    ],
+    "alerts": [
+      {
+        "casilla": "ATRS",
+        "evento": "Cambió de estado (pendiente → en_curso)",
+        "quien": "Esperando que Grenergy cargue un documento",
+        "fecha_limite": "29-12-2026"
+      },
+      {
+        "casilla": "ATRS",
+        "evento": "Nuevo pendiente",
+        "quien": "Esperando que Grenergy cargue un documento",
+        "fecha_limite": "29-12-2026"
+      }
+    ]
   }
 ]

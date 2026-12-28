@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "timestamp": "2026-12-28T22:00:27.168987+00:00",
+    "changes": [
+      "Casilla 'ATRS' cambió de estado: pendiente -> en_curso",
+      "'ATRS': nuevo pendiente — Esperando que Grenergy cargue un documento (fecha límite 29-12-2026)."
+    ]
+  }
+]
